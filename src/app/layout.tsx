@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import { GoogleAnalytics } from "@next/third-parties/google";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.epiceditiontours.com"),
@@ -140,6 +141,7 @@ export default function RootLayout({
 
         {children}
       </body>
+      <GoogleAnalytics gaId="G-K7QTX8SYCH" />
     </html>
   );
 }
